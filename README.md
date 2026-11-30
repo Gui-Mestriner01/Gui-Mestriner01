@@ -39,7 +39,7 @@ Plataforma educacional gamificada para o ensino fundamental, feita como meu TCC.
 
 ### Atividade
 
-<img src="https://raw.githubusercontent.com/Gui-Mestriner01/Gui-Mestriner01/output/snake.svg" alt="contribuições" width="100%" />
+<img src="https://raw.githubusercontent.com/Gui-Mestriner01/Gui-Mestriner01/main/profile-3d-contrib/profile-3d.svg" alt="contribuições em 3D" width="100%" />
 
 <br/>
 
