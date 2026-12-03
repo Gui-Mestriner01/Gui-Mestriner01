@@ -142,8 +142,8 @@ em minutos, o aluno entra com o código da turma e joga — sem senha, sem fric�
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gui-Mestriner01&repo=RL-Store&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" />
 </a>
 
-<a href="https://github.com/Gui-Mestriner01/pata-feliz-sistema">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gui-Mestriner01&repo=pata-feliz-sistema&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" />
+<a href="https://github.com/Gui-Mestriner01/iai-duelo-samurai">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gui-Mestriner01&repo=iai-duelo-samurai&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" />
 </a>
 
 </div>
@@ -152,7 +152,7 @@ em minutos, o aluno entra com o código da turma e joga — sem senha, sem fric�
 | :--- | :--- | :--- |
 | **Saber+** | TCC — plataforma educacional gamificada | `JavaScript` `MySQL` |
 | **RL Store** | Catálogo online de loja de roupas + painel admin | `PHP` `MySQL` |
-| **Pata Feliz** | Sistema para pet shop de banho e tosa | `PHP` `Bootstrap` |
+| **IAI – Duelo Samurai** | Treino de tempo de reação para Android que usa os sensores do celular | `Kotlin` `Jetpack Compose` |
 | **Calculadora Docker** | Estudo de containers e orquestração *(privado)* | `Shell` `Docker` |
 
 <div align="center">
